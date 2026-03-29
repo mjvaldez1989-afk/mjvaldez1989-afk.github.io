@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Marvin Valdez | SEO Manager &amp; Copywriter</title>
+<meta name="description" content="Marvin Valdez is an SEO Manager and Copywriter who helps brands get found, get read, and get results. Based in Cebu City, working globally.">
+<meta name="author" content="Marvin Valdez">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box}
+:root{--bg:#0a0a0b;--bg-elevated:rgba(255,255,255,0.04);--text:#ffffff;--text-secondary:rgba(255,255,255,0.55);--accent:#D97757;--accent-glow:rgba(217,119,87,0.15);--card-bg:rgba(255,255,255,0.05);--card-border:rgba(255,255,255,0.08);--glass-bg:rgba(255,255,255,0.06);--glass-border:rgba(255,255,255,0.12);--radius:16px;--radius-sm:10px;--font:'Inter',-apple-system,BlinkMacSystemFont,sans-serif}
+html{scroll-behavior:smooth;scrollbar-width:thin;scrollbar-color:var(--accent) var(--bg)}
+body{font-family:var(--font);background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+.progress-bar{position:fixed;top:0;left:0;height:2px;background:linear-gradient(90deg,var(--accent),#e8a87c);z-index:1000;transition:width 0.1s linear}
+.nav-dots{position:fixed;right:24px;top:50%;transform:translateY(-50%);z-index:100;display:flex;flex-direction:column;gap:14px}
+.nav-dot{width:10px;height:10px;border-radius:50%;border:1.5px solid rgba(255,255,255,0.25);background:transparent;cursor:pointer;transition:all 0.3s ease;position:relative}
+.nav-dot.active{background:var(--accent);border-color:var(--accent);box-shadow:0 0 12px var(--accent-glow)}
+.nav-dot:hover{border-color:var(--accent)}
+.nav-dot .tooltip{position:absolute;right:20px;top:50%;transform:translateY(-50%);background:rgba(0,0,0,0.85);color:var(--text);padding:4px 10px;border-radius:6px;font-size:11px;white-space:nowrap;opacity:0;pointer-events:none;transition:opacity 0.2s;letter-spacing:0.03em}
+.nav-dot:hover .tooltip{opacity:1}
+.grain{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:999;opacity:0.025;background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noise'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noise)'/%3E%3C/svg%3E")}
+section{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:80px 24px;position:relative}
+.container{max-width:960px;width:100%;margin:0 auto}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity 0.7s ease,transform 0.7s ease}
+.reveal.visible{opacity:1;transform:translateY(0)}
+.hero{min-height:100vh;display:flex;align-items:center;position:relative}
+.hero::before{content:'';position:absolute;top:-20%;right:-15%;width:500px;height:500px;background:radial-gradient(circle,var(--accent-glow) 0%,transparent 70%);border-radius:50%;filter:blur(80px);pointer-events:none}
+.hero-label{font-size:12px;letter-spacing:0.2em;text-transform:uppercase;color:var(--accent);font-weight:500;margin-bottom:20px}
+.hero h1{font-size:clamp(2.4rem,5.5vw,4rem);font-weight:700;line-height:1.1;letter-spacing:-0.03em;margin-bottom:24px}
+.hero h1 .highlight{background:linear-gradient(135deg,var(--accent),#e8a87c);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.hero p{font-size:1.1rem;color:var(--text-secondary);max-width:540px;line-height:1.7;margin-bottom:36px}
+.hero-cta{display:inline-flex;align-items:center;gap:8px;padding:14px 28px;background:var(--accent);color:#fff;text-decoration:none;border-radius:999px;font-weight:500;font-size:0.95rem;transition:all 0.3s ease;letter-spacing:0.01em}
+.hero-cta:hover{background:#c4613f;transform:translateY(-2px);box-shadow:0 8px 30px var(--accent-glow)}
+.hero-cta svg{width:16px;height:16px;transition:transform 0.3s}
+.hero-cta:hover svg{transform:translateX(3px)}
+.services-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:48px}
+.service-card{background:var(--glass-bg);border:1px solid var(--glass-border);border-radius:var(--radius);padding:32px 24px;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);transition:all 0.35s ease}
+.service-card:hover{border-color:rgba(217,119,87,0.3);transform:translateY(-4px);box-shadow:0 12px 40px rgba(0,0,0,0.3)}
+.service-icon{width:40px;height:40px;border-radius:var(--radius-sm);background:var(--accent-glow);display:flex;align-items:center;justify-content:center;margin-bottom:20px;color:var(--accent)}
+.service-card h3{font-size:1.05rem;font-weight:600;margin-bottom:10px;letter-spacing:-0.01em}
+.service-card p{font-size:0.88rem;color:var(--text-secondary);line-height:1.65}
+.section-label{font-size:12px;letter-spacing:0.2em;text-transform:uppercase;color:var(--accent);font-weight:500;margin-bottom:12px}
+.section-title{font-size:clamp(1.8rem,3.5vw,2.6rem);font-weight:700;letter-spacing:-0.03em;line-height:1.15}
+.stats-section{background:var(--bg-elevated);border-top:1px solid var(--card-border);border-bottom:1px solid var(--card-border)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:32px;margin-top:48px;text-align:center}
+.stat-item .stat-number{font-size:clamp(2rem,4vw,3rem);font-weight:700;letter-spacing:-0.03em;background:linear-gradient(135deg,var(--accent),#e8a87c);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+.stat-item .stat-label{font-size:0.82rem;color:var(--text-secondary);margin-top:6px;letter-spacing:0.02em}
+.case-study-card{background:var(--glass-bg);border:1px solid var(--glass-border);border-radius:var(--radius);padding:48px;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);margin-top:48px;position:relative;overflow:hidden}
+.case-study-card::before{content:'';position:absolute;top:0;left:0;width:100%;height:3px;background:linear-gradient(90deg,var(--accent),#e8a87c,transparent)}
+.case-study-badge{display:inline-block;padding:4px 12px;background:var(--accent-glow);color:var(--accent);border-radius:999px;font-size:11px;font-weight:600;letter-spacing:0.1em;text-transform:uppercase;margin-bottom:20px}
+.case-study-card h3{font-size:1.5rem;font-weight:700;margin-bottom:8px;letter-spacing:-0.02em}
+.case-study-client{font-size:0.9rem;color:var(--text-secondary);margin-bottom:24px}
+.case-study-results{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;margin:28px 0;padding:24px 0;border-top:1px solid var(--card-border);border-bottom:1px solid var(--card-border)}
+.result-item .result-number{font-size:1.6rem;font-weight:700;color:var(--accent)}
+.result-item .result-desc{font-size:0.8rem;color:var(--text-secondary);margin-top:4px}
+.case-study-desc{font-size:0.95rem;color:var(--text-secondary);line-height:1.7;margin-bottom:24px}
+.case-study-link{display:inline-flex;align-items:center;gap:6px;color:var(--accent);text-decoration:none;font-weight:500;font-size:0.9rem;transition:gap 0.3s}
+.case-study-link:hover{gap:10px}
+.work-list{margin-top:48px;display:flex;flex-direction:column;gap:20px}
+.work-item{background:var(--glass-bg);border:1px solid var(--glass-border);border-radius:var(--radius);padding:28px 32px;backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);display:flex;align-items:flex-start;gap:20px;transition:all 0.35s ease}
+.work-item:hover{border-color:rgba(217,119,87,0.2);transform:translateX(6px)}
+.work-item-icon{width:36px;height:36px;border-radius:8px;background:var(--accent-glow);display:flex;align-items:center;justify-content:center;flex-shrink:0;margin-top:2px;color:var(--accent)}
+.work-item h3{font-size:1rem;font-weight:600;margin-bottom:6px}
+.work-item p{font-size:0.87rem;color:var(--text-secondary);line-height:1.6}
+.cta-section{text-align:center}
+.cta-section .section-title{margin-bottom:16px}
+.cta-section p{font-size:1.05rem;color:var(--text-secondary);max-width:480px;margin:0 auto 36px;line-height:1.7}
+.cta-links{display:flex;flex-direction:column;align-items:center;gap:12px}
+.cta-linkedin{font-size:0.88rem;color:var(--text-secondary);text-decoration:none;transition:color 0.3s}
+.cta-linkedin:hover{color:var(--accent)}
+footer{text-align:center;padding:40px 24px;font-size:0.78rem;color:rgba(255,255,255,0.3);border-top:1px solid var(--card-border)}
+.particles{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:0}
+.particle{position:absolute;width:2px;height:2px;background:rgba(217,119,87,0.2);border-radius:50%;animation:float linear infinite}
+@keyframes float{0%{transform:translateY(100vh) rotate(0deg);opacity:0}10%{opacity:1}90%{opacity:1}100%{transform:translateY(-100px) rotate(720deg);opacity:0}}
+@media(max-width:768px){.services-grid{grid-template-columns:1fr}.stats-grid{grid-template-columns:repeat(2,1fr);gap:24px}.case-study-results{grid-template-columns:1fr;gap:16px}.case-study-card{padding:28px 20px}.nav-dots{display:none}.work-item{flex-direction:column;gap:12px}section{padding:60px 20px}}
+@media(max-width:480px){.stats-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+<div class="progress-bar" id="progressBar"></div>
+<div class="grain"></div>
+<div class="particles" id="particles"></div>
+<nav class="nav-dots" id="navDots">
+  <div class="nav-dot active" data-section="hero"><span class="tooltip">Home</span></div>
+  <div class="nav-dot" data-section="services"><span class="tooltip">What I Do</span></div>
+  <div class="nav-dot" data-section="stats"><span class="tooltip">Results</span></div>
+  <div class="nav-dot" data-section="casestudy"><span class="tooltip">Case Study</span></div>
+  <div class="nav-dot" data-section="work"><span class="tooltip">Work</span></div>
+  <div class="nav-dot" data-section="cta"><span class="tooltip">Contact</span></div>
+</nav>
+<section class="hero" id="hero">
+  <div class="container">
+    <div class="reveal">
+      <p class="hero-label">SEO Manager &amp; Copywriter</p>
+      <h1>I help brands <span class="highlight">get found</span>, get read, and get results.</h1>
+      <p>SEO strategy, content that ranks, and copy that converts. Currently leading search and content at Britt Creative Co. and DNA Magazine Australia.</p>
+      <a href="#cta" class="hero-cta">Get in touch <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></a>
+    </div>
+  </div>
+</section>
+<section id="services">
+  <div class="container">
+    <div class="reveal"><p class="section-label">Services</p><h2 class="section-title">What I do</h2></div>
+    <div class="services-grid">
+      <div class="service-card reveal">
+        <div class="service-icon"><svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg></div>
+        <h3>SEO Strategy</h3>
+        <p>Technical audits, keyword research, on-page and off-page optimization, local SEO, and GEO/AEO strategies for AI search visibility.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon"><svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg></div>
+        <h3>Copywriting</h3>
+        <p>Blog articles, landing pages, ad copy for Google and Bing, email campaigns, and editorial features. Written for people, optimized for search.</p>
+      </div>
+      <div class="service-card reveal">
+        <div class="service-icon"><svg width="20" height="20" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg></div>
+        <h3>Marketing Coordination</h3>
+        <p>Email campaigns, social media content, editorial calendars, and cross-channel coordination across multiple platforms and publications.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="stats-section" id="stats">
+  <div class="container">
+    <div class="reveal"><p class="section-label">Results</p><h2 class="section-title">Numbers that matter</h2></div>
+    <div class="stats-grid reveal">
+      <div class="stat-item"><div class="stat-number" data-target="758">0%</div><div class="stat-label">Increase in Impressions</div></div>
+      <div class="stat-item"><div class="stat-number" data-target="136">0%</div><div class="stat-label">Increase in Clicks</div></div>
+      <div class="stat-item"><div class="stat-number" data-target="6">0</div><div class="stat-label">Avg. Keyword Ranking (from 32.8)</div></div>
+      <div class="stat-item"><div class="stat-number" data-target="5">0</div><div class="stat-label">Active SEO Clients</div></div>
+    </div>
+  </div>
+</section>
+<section id="casestudy">
+  <div class="container">
+    <div class="reveal"><p class="section-label">Featured Case Study</p><h2 class="section-title">Mozza Roasters</h2></div>
+    <div class="case-study-card reveal">
+      <span class="case-study-badge">SEO + Content + Web</span>
+      <h3>From invisible to page one in five months</h3>
+      <p class="case-study-client">Specialty coffee roaster in Spartanburg, SC (via Britt Creative Co.)</p>
+      <div class="case-study-results">
+        <div class="result-item"><div class="result-number">+758%</div><div class="result-desc">Search impressions (97.1K to 833K)</div></div>
+        <div class="result-item"><div class="result-number">+136%</div><div class="result-desc">Organic clicks (991 to 2.34K)</div></div>
+        <div class="result-item"><div class="result-number">32.8 &#x2192; 6</div><div class="result-desc">Avg. keyword ranking (now page 1)</div></div>
+      </div>
+      <p class="case-study-desc">Full SEO/GEO/AEO/UX audit, website rebuild, ongoing content strategy, email and social marketing. A local coffee brand that now dominates local search and drives consistent online sales.</p>
+      <a href="https://brittcreative.co/case_studies/mozza-roasters/" target="_blank" class="case-study-link">Read the full case study <svg width="14" height="14" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></a>
+    </div>
+  </div>
+</section>
+<section id="work">
+  <div class="container">
+    <div class="reveal"><p class="section-label">Where I Work</p><h2 class="section-title">Current roles</h2></div>
+    <div class="work-list">
+      <div class="work-item reveal">
+        <div class="work-item-icon"><svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg></div>
+        <div><h3>Britt Creative Co.</h3><p>SEO Manager directing search and content strategy for 5 clients. Technical audits, keyword research, ad copy, blog content, and AI search optimization (GEO/AEO). Based in North Carolina.</p></div>
+      </div>
+      <div class="work-item reveal">
+        <div class="work-item-icon"><svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M19 20H5a2 2 0 01-2-2V6a2 2 0 012-2h10a2 2 0 012 2v1m2 13a2 2 0 01-2-2V7m2 13a2 2 0 002-2V9a2 2 0 00-2-2h-2m-4-3H9M7 16h6M7 8h6v4H7V8z"/></svg></div>
+        <div><h3>DNA Magazine Australia</h3><p>Marketing Coordinator and SEO Copywriter. News, features, social, and email for a global LGBTQIA+ readership. Australian English, verified quotes, in-text citations.</p></div>
+      </div>
+      <div class="work-item reveal">
+        <div class="work-item-icon"><svg width="18" height="18" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253"/></svg></div>
+        <div><h3>Freelance Copywriting</h3><p>Amazon book descriptions, direct-response copy, and non-fiction book concepts for independent publishers and authors.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="cta-section" id="cta">
+  <div class="container">
+    <div class="reveal">
+      <p class="section-label">Get in touch</p>
+      <h2 class="section-title">Ready to talk?</h2>
+      <p>Whether you need an SEO audit, a content strategy, or a copywriter who actually checks their facts, I'd like to hear from you.</p>
+      <div class="cta-links">
+        <a href="mailto:mjvaldez1989@gmail.com" class="hero-cta">Email me <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" width="16" height="16"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg></a>
+        <a href="https://linkedin.com/in/marvelousmarv" target="_blank" class="cta-linkedin">linkedin.com/in/marvelousmarv</a>
+        <span style="font-size:0.82rem;color:var(--text-secondary);margin-top:8px;">Cebu City, Philippines &middot; Available for remote work across all time zones</span>
+      </div>
+    </div>
+  </div>
+</section>
+<footer>&copy; 2026 Marvin Valdez. All rights reserved.</footer>
+<script>
+const progressBar=document.getElementById('progressBar');
+function updateProgress(){const s=window.scrollY,d=document.documentElement.scrollHeight-window.innerHeight;progressBar.style.width=(s/d*100)+'%'}
+const dots=document.querySelectorAll('.nav-dot'),sects=document.querySelectorAll('section');
+function updateDots(){let c='';sects.forEach(s=>{const r=s.getBoundingClientRect();if(r.top<=window.innerHeight/2&&r.bottom>window.innerHeight/2)c=s.id});dots.forEach(d=>d.classList.toggle('active',d.dataset.section===c))}
+dots.forEach(d=>d.addEventListener('click',()=>document.getElementById(d.dataset.section).scrollIntoView({behavior:'smooth'})));
+const reveals=document.querySelectorAll('.reveal');
+function checkReveal(){reveals.forEach(el=>{if(el.getBoundingClientRect().top<window.innerHeight*0.85)el.classList.add('visible')})}
+let statsAnimated=false;
+function animateStats(){if(statsAnimated)return;const r=document.getElementById('stats').getBoundingClientRect();if(r.top<window.innerHeight*0.75){statsAnimated=true;document.querySelectorAll('.stat-number').forEach(el=>{const t=parseInt(el.dataset.target),suf=el.textContent.includes('%')?'%':'';let c=0;const inc=t/60,tmr=setInterval(()=>{c+=inc;if(c>=t){c=t;clearInterval(tmr)}el.textContent=Math.floor(c)+suf},25)})}}
+const pc=document.getElementById('particles');
+for(let i=0;i<20;i++){const p=document.createElement('div');p.className='particle';p.style.left=Math.random()*100+'%';p.style.animationDuration=(15+Math.random()*25)+'s';p.style.animationDelay=Math.random()*20+'s';const w=(1+Math.random()*2)+'px';p.style.width=w;p.style.height=w;pc.appendChild(p)}
+document.querySelectorAll('.service-card.reveal,.work-item.reveal').forEach((el,i)=>el.style.transitionDelay=(i%3)*0.12+'s');
+window.addEventListener('scroll',()=>requestAnimationFrame(()=>{updateProgress();updateDots();checkReveal();animateStats()}),{passive:true});
+checkReveal();updateDots();updateProgress();
+</script>
+</body>
+</html>
